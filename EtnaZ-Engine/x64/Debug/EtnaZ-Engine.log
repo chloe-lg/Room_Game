@@ -1,0 +1,119 @@
+﻿  Furniture.cpp
+  Game.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'Game.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'Game.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Game.cpp(66,34): warning C4834: abandon de la valeur de retour de la fonction avec l’attribut [[nodiscard]]
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Game.cpp(159,15): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Game.cpp(242,19): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+  GameEngine.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'GameEngine.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'GameEngine.cpp')
+  
+  GameObject.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'GameObject.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'GameObject.cpp')
+  
+  GameState.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'GameState.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'GameState.cpp')
+  
+  Input.cpp
+  LoadLevel.cpp
+  main.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'main.cpp')
+  
+  Menu.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'Menu.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'Menu.cpp')
+  
+  StateMachine.cpp
+  Textures.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Textures.cpp(21,22): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Textures.cpp(42,19): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Textures.cpp(56,15): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+  TXAnimated.cpp
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(5,24): warning C4244:         ]
+  (compiler le fichier source 'TXAnimated.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244: 'initialisation' : conversion de 'T' en 'float', perte possible de données
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         with
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         [
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:             T=unsigned int
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\Globals.h(6,25): warning C4244:         ]
+  (compiler le fichier source 'TXAnimated.cpp')
+  
+C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\TXAnimated.cpp(25,56): warning C4244: '=' : conversion de 'int32_t' en 'float', perte possible de données
+  Génération de code en cours...
+  EtnaZ-Engine.vcxproj -> C:\Users\clima-grandguillotte\Documents\GitHub\Room_Game\x64\Debug\EtnaZ-Engine.exe

@@ -1,0 +1,5 @@
+﻿  Textures.cpp
+C:\Users\clocl\Documents\GitHub\Cleanup\EtnaZ-Engine\EtnaZ-Engine\Textures.cpp(21,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\clocl\Documents\GitHub\Cleanup\EtnaZ-Engine\EtnaZ-Engine\Textures.cpp(42,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\clocl\Documents\GitHub\Cleanup\EtnaZ-Engine\EtnaZ-Engine\Textures.cpp(56,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  EtnaZ-Engine.vcxproj -> C:\Users\clocl\Documents\GitHub\Cleanup\EtnaZ-Engine\x64\Debug\EtnaZ-Engine.exe
